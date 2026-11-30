@@ -7,6 +7,9 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const nextConfig = {
   turbopack: {
     root: __dirname,
+    resolveAlias: {
+      tailwindcss: path.join(__dirname, 'node_modules', 'tailwindcss'),
+    },
   },
 };
 
