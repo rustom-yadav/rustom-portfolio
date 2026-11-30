@@ -6,23 +6,23 @@ const strengths = [
     icon: '🏗️',
     title: 'System Architecture',
     description:
-      'Design scalable, maintainable systems with clean separation of concerns, RESTful APIs, and containerized deployments.',
+      'Design multi-tenant backends, layered RBAC & permission authorization, and resilient RESTful & WebSocket APIs.',
     accent: 'from-[#6366f1] to-[#818cf8]',
     borderColor: 'hover:border-[#6366f1]/30 dark:hover:border-[#6366f1]/20',
   },
   {
     icon: '🤖',
-    title: 'AI/LLM Integration',
+    title: 'AI & Agentic Systems',
     description:
-      'Build intelligent products with RAG pipelines, embeddings, LangChain, and local LLM inference — privacy-first approach.',
+      'Build local-first AI assistants, MCP tool layers, hybrid RAG pipelines, and privacy-preserving inference with Ollama & FastAPI.',
     accent: 'from-[#fb923c] to-[#fbbf24]',
     borderColor: 'hover:border-[#fb923c]/30 dark:hover:border-[#fb923c]/20',
   },
   {
     icon: '🚀',
-    title: 'Full Stack Delivery',
+    title: 'Full Stack & DevOps',
     description:
-      'Ship end-to-end products with Docker, CI/CD pipelines, payment integrations, and cloud deployments.',
+      'Ship production web and desktop apps with Next.js, Electron, Docker, and automated GitHub Actions CI/CD pipelines.',
     accent: 'from-[#22d3ee] to-[#34d399]',
     borderColor: 'hover:border-[#22d3ee]/30 dark:hover:border-[#22d3ee]/20',
   },
@@ -42,54 +42,54 @@ export default function About() {
         <AnimateOnScroll delay={100}>
           <div className="mt-6 space-y-5 text-base leading-[1.8] text-slate-600 dark:text-[#a1a1aa]">
             <p>
-              Hello! I&apos;m{' '}
-              <strong className="text-slate-900 dark:text-[#e4e4e7]">
-                Rustom
+              I&apos;m a Full Stack Software Engineer who builds scalable web
+              applications and backend systems, and also develops AI-powered
+              products. I&apos;m currently a Full Stack Developer Intern at{' '}
+              <strong className="font-medium text-slate-800 dark:text-[#e4e4e7]">
+                Site Guru Pvt. Ltd.
               </strong>
-              , a Full-Stack Software Engineer with a passion for building
-              impactful, user-facing products at scale. With over a year of
-              hands-on experience, I specialize in designing resilient system
-              architectures, shipping end-to-end web applications, and
-              integrating intelligent AI/LLM solutions into real-world products.
+              , where I independently designed and built a multi-organization
+              SaaS ERP platform with role-based and module-level access control.
             </p>
             <p>
-              Working across{' '}
+              I mainly work with{' '}
               <strong className="font-medium text-slate-800 dark:text-[#e4e4e7]">
                 JavaScript, TypeScript, and Python
               </strong>
-              , I build scalable architectures from the ground up using
-              technologies like Next.js, Node.js, and FastAPI. I back my
-              development with solid DevOps practices—utilizing{' '}
+              . My stack includes Next.js, React, Vue.js, Node.js, and FastAPI,
+              with MySQL, MongoDB, and SQLite for data. I also care about
+              reliable deployments, so I use{' '}
               <strong className="font-medium text-slate-800 dark:text-[#e4e4e7]">
                 Docker
               </strong>{' '}
-              for containerization, and configuring{' '}
+              and{' '}
               <strong className="font-medium text-slate-800 dark:text-[#e4e4e7]">
-                CI/CD pipelines
+                GitHub Actions
               </strong>{' '}
-              via GitHub Actions to ensure automated, predictable deployments.
+              to set up CI/CD pipelines.
             </p>
             <p>
-              My engineering capability is reflected in projects like my fully
-              local{' '}
+              Some of my recent projects are{' '}
               <strong className="font-medium text-slate-800 dark:text-[#e4e4e7]">
-                Privacy-First Chatbot
+                Jinn
               </strong>
-              ,{' '}
+              , a local-first desktop AI assistant built with Electron, FastAPI,
+              MCP tools, and hybrid cloud/Ollama inference;{' '}
               <strong className="font-medium text-slate-800 dark:text-[#e4e4e7]">
                 Mentovara
+              </strong>
+              , a multi-role EdTech platform with Razorpay webhook payments; and
+              a{' '}
+              <strong className="font-medium text-slate-800 dark:text-[#e4e4e7]">
+                Privacy-First RAG Chatbot
               </strong>{' '}
-              (a production-scale EdTech platform), and a dedicated{' '}
+              that runs on a local LLM. Outside of work, I contribute to open
+              source with{' '}
               <strong className="font-medium text-slate-800 dark:text-[#e4e4e7]">
-                Video Streaming API
-              </strong>
-              . Committed to engineering excellence, I also dedicate time to the
-              open-source community, making active contributions to major
-              repositories like{' '}
-              <strong className="font-medium text-slate-800 dark:text-[#e4e4e7]">
-                freeCodeCamp
-              </strong>
-              .
+                4 merged pull requests
+              </strong>{' '}
+              in freeCodeCamp, covering Python workshops and TypeScript/TSX
+              curriculum tooling.
             </p>
           </div>
         </AnimateOnScroll>
@@ -126,8 +126,18 @@ export default function About() {
               className="group inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#6366f1] to-[#22d3ee] px-7 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-indigo-500/25"
             >
               View Experience
-              <svg className="h-4 w-4 transition-transform group-hover:translate-x-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+              <svg
+                className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                strokeWidth={2}
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"
+                />
               </svg>
             </Link>
             <Link
