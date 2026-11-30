@@ -103,14 +103,14 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} flex min-h-screen flex-col antialiased`}
       >
         <ThemeProvider>
           <a href="#main" className="skip-link">
             Skip to main content
           </a>
           <Navbar />
-          <div id="main" className="min-w-0 w-full overflow-x-hidden min-h-screen">
+          <div id="main" className="flex min-w-0 w-full flex-1 flex-col overflow-x-hidden">
             {children}
           </div>
           <Footer />

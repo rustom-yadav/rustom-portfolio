@@ -4,8 +4,8 @@ import { projects } from '@/data/projects';
 
 export default function Projects() {
   return (
-    <div className="min-h-screen bg-slate-50 dark:bg-[#0a0a12]">
-      <main className="mx-auto max-w-[1200px] px-6 py-20">
+    <div className="flex-1 bg-slate-50 dark:bg-[#0a0a12]">
+      <main className="mx-auto max-w-[1200px] px-6 pt-10 pb-16 sm:pt-12 sm:pb-20">
         <AnimateOnScroll>
           <h2 className="mb-2 text-3xl font-bold text-slate-900 dark:text-[#e4e4e7]">
             Projects

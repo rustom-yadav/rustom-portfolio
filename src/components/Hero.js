@@ -72,7 +72,7 @@ export default function Hero() {
 
   return (
     <section
-      className="relative isolate w-full max-w-full overflow-hidden bg-gradient-to-br from-[#eef2ff] via-[#e0e7ff] to-[#c7d2fe] px-4 py-24 dark:from-[#0a0a12] dark:via-[#111128] dark:to-[#0f1b2e] sm:px-6 sm:py-32"
+      className="relative isolate flex-1 w-full max-w-full overflow-hidden bg-gradient-to-br from-[#eef2ff] via-[#e0e7ff] to-[#c7d2fe] px-4 py-14 dark:from-[#0a0a12] dark:via-[#111128] dark:to-[#0f1b2e] sm:px-6 sm:py-20"
       aria-labelledby="hero-heading"
     >
       {/* Ambient floating orbs */}

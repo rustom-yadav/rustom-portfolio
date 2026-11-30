@@ -65,24 +65,48 @@ export default function Skills() {
   ];
 
   return (
-    <div className="min-h-screen bg-white dark:bg-[#0a0a12]">
-      <main className="mx-auto max-w-[1200px] px-6 py-20">
+    <div className="flex-1 bg-white dark:bg-[#0a0a12]">
+      <main className="mx-auto max-w-[1200px] px-6 pt-10 pb-16 sm:pt-12 sm:pb-20">
         <AnimateOnScroll>
           <h2 className="mb-2 text-3xl font-bold text-slate-900 dark:text-[#e4e4e7]">
             Skills
           </h2>
-          <p className="mb-12 text-sm text-slate-500 dark:text-[#a1a1aa]">
-            Technologies and tools I work with
+          <p className="mb-5 text-sm text-slate-500 dark:text-[#a1a1aa]">
+            Technologies and tools I work with across {categoryOrder.length} domains
           </p>
+
+          {/* Category quick-jump pills so visitors see all sections below */}
+          <nav
+            aria-label="Skill categories"
+            className="mb-8 flex flex-wrap gap-2"
+          >
+            {categoryOrder.map((category) => {
+              const items = byCategory[category];
+              if (!items) return null;
+              return (
+                <a
+                  key={category}
+                  href={`#category-${category}`}
+                  className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 transition-all hover:-translate-y-0.5 hover:border-[#6366f1]/40 hover:bg-[#6366f1]/5 hover:text-[#6366f1] dark:border-[#27272a] dark:bg-[#1a1a24] dark:text-[#a1a1aa] dark:hover:border-[#22d3ee]/40 dark:hover:text-[#22d3ee]"
+                >
+                  <span>{categoryIcons[category] || '💡'}</span>
+                  <span>{categoryLabels[category] || category}</span>
+                  <span className="rounded-full bg-slate-200/70 px-1.5 py-0.5 text-[10px] font-semibold text-slate-500 dark:bg-[#27272a] dark:text-[#71717a]">
+                    {items.length}
+                  </span>
+                </a>
+              );
+            })}
+          </nav>
         </AnimateOnScroll>
-        <div className="space-y-14">
+        <div className="space-y-10">
           {categoryOrder.map((category, catIndex) => {
             const items = byCategory[category];
             if (!items) return null;
 
             return (
               <AnimateOnScroll key={category} delay={catIndex * 100}>
-                <section>
+                <section id={`category-${category}`} className="scroll-mt-24">
                   {/* Category header with icon and decorative line */}
                   <div className="mb-6 flex items-center gap-3">
                     <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-100 text-lg dark:bg-[#1a1a24]">

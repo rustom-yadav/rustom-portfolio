@@ -86,12 +86,12 @@ const channels = [
 
 export default function Contact() {
   return (
-    <div className="relative min-h-screen bg-slate-50 dark:bg-[#0a0a12] overflow-hidden">
+    <div className="relative flex-1 bg-slate-50 dark:bg-[#0a0a12] overflow-hidden">
       {/* Ambient orbs */}
       <div className="ambient-orb ambient-orb-1" aria-hidden />
       <div className="ambient-orb ambient-orb-2" aria-hidden />
 
-      <main className="relative mx-auto max-w-2xl px-6 py-20">
+      <main className="relative mx-auto max-w-2xl px-6 pt-10 pb-16 sm:pt-12 sm:pb-20">
         <AnimateOnScroll>
           <h2 className="mb-2 text-3xl font-bold">
             <span className="gradient-text-animated">
