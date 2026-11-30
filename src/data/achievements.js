@@ -30,7 +30,7 @@ export const contributions = [
     id: 1,
     repo: 'freeCodeCamp/freeCodeCamp',
     title:
-      'Created a 17-step interactive Python workshop for freeCodeCamp learners, teaching fundamental Python concepts through a hands-on kitchen inventory tracker project.',
+      'Created a Python Functions workshop with 17 challenge steps empowering millions of global learners with interactive, hands-on coding exercises.',
     prNumber: 68279,
     link: 'https://github.com/freeCodeCamp/freeCodeCamp/pull/68279',
   },
@@ -38,23 +38,24 @@ export const contributions = [
     id: 2,
     repo: 'freeCodeCamp/freeCodeCamp',
     title:
-      'Added editor support for TypeScript and TSX files, enabling editable code regions in the curriculum',
-    prNumber: 67537,
-    link: 'https://github.com/freeCodeCamp/freeCodeCamp/pull/67537',
+      'Fixed the curriculum budget app spend chart to count transfer withdrawals.',
+    prNumber: 71398,
+    link: 'https://github.com/freeCodeCamp/freeCodeCamp/pull/71398',
   },
   {
     id: 3,
     repo: 'freeCodeCamp/freeCodeCamp',
     title:
-      'Audited and fixed editable regions across the reusable mega-navbar curriculum module',
-    prNumber: 67782,
-    link: 'https://github.com/freeCodeCamp/freeCodeCamp/pull/67782',
+      "Enhanced the platform's learning environment by adding support for editable coding regions in TypeScript/TSX files and auditing UI components.",
+    prNumber: 67537,
+    link: 'https://github.com/freeCodeCamp/freeCodeCamp/pull/67537',
   },
   {
     id: 4,
-    repo: 'ed-donner/llm_engineering',
-    title: 'Contributed an AI-powered Resume Builder Agent to an LLM Engineering course repository.',
-    prNumber: 3232,
-    link: 'https://github.com/ed-donner/llm_engineering/pull/3232',
+    repo: 'freeCodeCamp/freeCodeCamp',
+    title:
+      'Audited and fixed editable regions across the reusable mega-navbar curriculum module.',
+    prNumber: 67782,
+    link: 'https://github.com/freeCodeCamp/freeCodeCamp/pull/67782',
   },
 ];
