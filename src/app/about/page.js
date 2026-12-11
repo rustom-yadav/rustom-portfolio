@@ -42,23 +42,26 @@ export default function About() {
         <AnimateOnScroll delay={100}>
           <div className="mt-6 space-y-5 text-base leading-[1.8] text-slate-600 dark:text-[#a1a1aa]">
             <p>
-              I&apos;m a Full Stack Software Engineer who builds scalable web
-              applications and backend systems, and also develops AI-powered
-              products. I&apos;m currently a Full Stack Developer Intern at{' '}
+              I&apos;m a Full Stack Software Engineer focused on building
+              production-ready web applications, backend systems, and AI-powered
+              products. I&apos;m currently working as a Full Stack Developer
+              Intern at{' '}
               <strong className="font-medium text-slate-800 dark:text-[#e4e4e7]">
                 Site Guru Pvt. Ltd.
               </strong>
-              , where I independently designed and built a multi-organization
-              SaaS ERP platform with role-based and module-level access control.
+              , where I independently designed and developed a
+              multi-organization SaaS ERP platform, handling everything from
+              system architecture and backend development to role-based access
+              control and module-level authorization.
             </p>
             <p>
-              I mainly work with{' '}
+              I primarily work with{' '}
               <strong className="font-medium text-slate-800 dark:text-[#e4e4e7]">
                 JavaScript, TypeScript, and Python
               </strong>
-              . My stack includes Next.js, React, Vue.js, Node.js, and FastAPI,
-              with MySQL, MongoDB, and SQLite for data. I also care about
-              reliable deployments, so I use{' '}
+              . My technology stack includes Next.js, React, Vue.js, Node.js,
+              and FastAPI, along with MySQL, MongoDB, and SQLite. I also focus
+              on production reliability, using{' '}
               <strong className="font-medium text-slate-800 dark:text-[#e4e4e7]">
                 Docker
               </strong>{' '}
@@ -66,30 +69,41 @@ export default function About() {
               <strong className="font-medium text-slate-800 dark:text-[#e4e4e7]">
                 GitHub Actions
               </strong>{' '}
-              to set up CI/CD pipelines.
+              to build automated CI/CD pipelines and streamline deployments.
             </p>
             <p>
-              Some of my recent projects are{' '}
+              My recent projects include{' '}
               <strong className="font-medium text-slate-800 dark:text-[#e4e4e7]">
                 Jinn
               </strong>
               , a local-first desktop AI assistant built with Electron, FastAPI,
-              MCP tools, and hybrid cloud/Ollama inference;{' '}
+              MCP tool integrations, and hybrid cloud/Ollama inference;{' '}
               <strong className="font-medium text-slate-800 dark:text-[#e4e4e7]">
                 Mentovara
               </strong>
-              , a multi-role EdTech platform with Razorpay webhook payments; and
-              a{' '}
+              , a multi-role EdTech platform featuring Razorpay webhook-based
+              payments; and a{' '}
               <strong className="font-medium text-slate-800 dark:text-[#e4e4e7]">
                 Privacy-First RAG Chatbot
               </strong>{' '}
-              that runs on a local LLM. Outside of work, I contribute to open
-              source with{' '}
+              powered by local LLMs and hybrid retrieval.
+            </p>
+            <p>
+              Beyond building software, I also work on{' '}
               <strong className="font-medium text-slate-800 dark:text-[#e4e4e7]">
-                4 merged pull requests
-              </strong>{' '}
-              in freeCodeCamp, covering Python workshops and TypeScript/TSX
-              curriculum tooling.
+                AI-generated code evaluation through BenchPress
+              </strong>
+              , where I author code-quality evaluation rubrics, assess AI model
+              outputs, provide structured verdicts, and determine whether code
+              changes meet merge-readiness standards.
+            </p>
+            <p>
+              I&apos;m also an{' '}
+              <strong className="font-medium text-slate-800 dark:text-[#e4e4e7]">
+                Open Source contributor
+              </strong>
+              , with 4 merged pull requests in freeCodeCamp, contributing to
+              Python workshops and TypeScript/TSX curriculum tooling.
             </p>
           </div>
         </AnimateOnScroll>

@@ -48,7 +48,7 @@ function TypewriterRole() {
           }
         }
       },
-      deleting ? 40 : 80,
+      deleting ? 40 : 80
     );
 
     return () => clearTimeout(timeout);
@@ -111,7 +111,7 @@ export default function Hero() {
                   className="flex h-full w-full items-center justify-center bg-gradient-to-br from-[#6366f1] to-[#22d3ee] text-4xl font-bold text-white sm:text-5xl"
                   aria-hidden
                 >
-                  RY
+                  VY
                 </span>
               )}
             </div>
@@ -133,8 +133,15 @@ export default function Hero() {
             id="hero-heading"
             className="animate-fade-in-up mb-3 text-3xl font-extrabold tracking-tight sm:text-4xl md:text-5xl"
           >
-            <span className="text-slate-900 dark:text-white">Hi, I&apos;m </span>
-            <span className="gradient-text-animated">Rustom Yadav</span>
+            <span className="text-slate-900 dark:text-white">I am </span>
+            <span className="gradient-text-animated">Vijay Yadav</span>
+            <span className="sr-only">, </span>
+            <span className="mt-1.5 block text-base font-medium tracking-normal text-slate-600 dark:text-[#a1a1aa] sm:text-lg">
+              also known as{' '}
+              <span className="font-semibold text-[#6366f1] dark:text-[#22d3ee]">
+                Rustom
+              </span>
+            </span>
           </h1>
 
           {/* Typewriter subtitle */}
@@ -150,12 +157,14 @@ export default function Hero() {
           <div className="animate-fade-in-up delay-300 mb-6 max-w-xl text-base leading-relaxed text-slate-600 dark:text-[#a1a1aa]">
             <p>
               Full Stack Software Engineer with 1+ year of hands-on experience
-              building and deploying end-to-end web applications using
-              JavaScript, TypeScript, and Python. Delivered 3+
-              production-grade projects with technologies including Next.js,
-              Node.js, FastAPI, Docker, and CI/CD pipelines. Proven ability to
-              integrate AI/LLM solutions into real-world products. Open Source
-              contributor to freeCodeCamp.
+              building and deploying end-to-end applications using JavaScript,
+              TypeScript, and Python. Built and shipped 3+ production-grade
+              projects using Next.js, Node.js, FastAPI, Docker, and CI/CD
+              pipelines. Experienced in integrating AI/LLM capabilities into
+              real-world products and evaluating AI-generated code on
+              BenchPress—authoring code-quality rubrics, reviewing model
+              outputs, delivering evaluation verdicts, and determining merge
+              readiness. Open-source contributor to freeCodeCamp.
             </p>
           </div>
 
@@ -180,8 +189,18 @@ export default function Hero() {
               className="group inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#6366f1] to-[#22d3ee] px-7 py-3.5 text-sm font-semibold text-white shadow-lg shadow-indigo-500/25 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-indigo-500/30"
             >
               View Projects
-              <svg className="h-4 w-4 transition-transform group-hover:translate-x-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+              <svg
+                className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                strokeWidth={2}
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"
+                />
               </svg>
             </Link>
             <a
