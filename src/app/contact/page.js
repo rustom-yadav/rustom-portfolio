@@ -19,7 +19,7 @@ const channels = [
     ),
   },
   {
-    href: 'mailto:rustomyadav@outlook.com',
+    href: 'mailto:vijayyadav.official@outlook.com',
     label: 'Email',
     desc: 'Send me a message anytime.',
     color: 'group-hover:text-[#6366f1] dark:group-hover:text-[#22d3ee]',
@@ -112,7 +112,7 @@ export default function Contact() {
               Send a Message
             </h3>
             <form
-              action={`mailto:rustomyadav@outlook.com`}
+              action={`mailto:vijayyadav.official@outlook.com`}
               method="GET"
               className="space-y-4"
             >

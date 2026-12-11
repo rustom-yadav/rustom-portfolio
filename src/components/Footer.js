@@ -14,7 +14,7 @@ const socialLinks = [
     ),
   },
   {
-    href: 'mailto:rustomyadav@outlook.com',
+    href: 'mailto:vijayyadav.official@outlook.com',
     label: 'Email',
     icon: (
       <svg
