@@ -16,29 +16,29 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   metadataBase: new URL('https://rustom-portfolio.vercel.app'),
-  title: 'Rustom Yadav | Software Engineer',
+  title: 'Vijay Yadav, aka Rustom | Software Engineer',
   description:
-    'Portfolio of Rustom Yadav, Software Engineer and system architecture enthusiast, Building scalable web ecosystems with Generative & Agentic AI Systems',
+    'Portfolio of Vijay Yadav — Software Engineer building scalable web applications, backend systems, and Generative & Agentic AI products.',
   keywords: [
-    'Software Engineer',
+    'Vijay Yadav',
     'Rustom Yadav',
+    'Rustom',
+    'Vijay',
+    'Software Engineer',
+    'Full Stack Developer',
     'System Design',
     'Generative AI',
     'Agentic AI',
-    'MERN Stack',
     'Next.js',
     'FastAPI',
+    'MERN Stack',
     'Docker',
     'GitHub Actions',
-    'Full Stack Developer',
     'Web Developer',
-    'Machine Learning Engineer',
-    'Developer',
-    'Rustom',
   ],
-  authors: [{ name: 'Rustom Yadav' }],
-  creator: 'Rustom Yadav',
-  publisher: 'Rustom Yadav',
+  authors: [{ name: 'Vijay Yadav' }],
+  creator: 'Vijay Yadav',
+  publisher: 'Vijay Yadav',
   robots: {
     index: true,
     follow: true,
@@ -54,27 +54,27 @@ export const metadata = {
   },
 
   openGraph: {
-    title: 'Rustom Yadav | Software Engineer',
+    title: 'Vijay Yadav, aka Rustom | Software Engineer',
     description:
-      'Software Engineer building Softwares and systems with AI & JavaScript, TypeScript and Python.',
+      'Software Engineer building scalable web apps, backend systems, and AI products with JavaScript, TypeScript, and Python.',
     type: 'website',
     locale: 'en_IN',
     url: 'https://rustom-portfolio.vercel.app/',
-    siteName: 'Rustom Yadav',
+    siteName: 'Vijay Yadav',
     images: [
       {
         url: '/rustom-yadav.jpg',
         width: 1200,
         height: 630,
-        alt: 'Rustom Yadav',
+        alt: 'Vijay Yadav — Software Engineer',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Rustom Yadav | Software Engineer',
+    title: 'Vijay Yadav, aka Rustom | Software Engineer',
     description:
-      'Portfolio of Rustom Yadav, Software Engineer and system architecture enthusiast, Building scalable web ecosystems with Generative & Agentic AI Systems',
+      'Portfolio of Vijay Yadav — Software Engineer building scalable web applications, backend systems, and Generative & Agentic AI products.',
     images: ['/rustom-yadav.jpg'],
   },
   verification: {
@@ -86,12 +86,13 @@ export default function RootLayout({ children }) {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Person',
-    name: 'Rustom Yadav',
+    name: 'Vijay Yadav',
+    alternateName: ['Rustom', 'Rustom Yadav'],
     url: 'https://rustom-portfolio.vercel.app',
     image: 'https://rustom-portfolio.vercel.app/rustom-yadav.jpg',
     jobTitle: 'Software Engineer',
     description:
-      'Software Engineer building Softwares and systems with AI & JavaScript, TypeScript and Python.',
+      'Software Engineer building scalable web applications, backend systems, and AI products with JavaScript, TypeScript, and Python.',
     address: {
       '@type': 'PostalAddress',
       addressLocality: 'New Delhi',
@@ -119,7 +120,10 @@ export default function RootLayout({ children }) {
             Skip to main content
           </a>
           <Navbar />
-          <div id="main" className="flex min-w-0 w-full flex-1 flex-col overflow-x-hidden">
+          <div
+            id="main"
+            className="flex min-w-0 w-full flex-1 flex-col overflow-x-hidden"
+          >
             {children}
           </div>
           <Footer />
