@@ -3,7 +3,7 @@
 > **Live:** [🌐 View Live](https://rustom-portfolio.vercel.app) ·
 > **Repo:** [📂 Source Code](https://github.com/rustom-yadav/rustom-portfolio)
 
-Portfolio website of **Rustom Yadav** — Software Engineer & System Architecture Enthusiast, Building scalable web ecosystems with Generative & Agentic AI Systems. Built with Next.js, Tailwind CSS, and dark/light theme support.
+Portfolio website of **Vijay Yadav (also known as Rustom)** — Software Engineer & System Architecture Enthusiast, Building scalable web ecosystems with Generative & Agentic AI Systems. Built with Next.js, Tailwind CSS, and dark/light theme support.
 
 ---
 
@@ -45,5 +45,3 @@ Open [http://localhost:3000](http://localhost:3000).
 Licensed under the [MIT License](LICENSE). See [LICENSE](LICENSE) for details.
 
 ---
-
-© [Rustom Yadav](https://github.com/rustom-yadav)
