@@ -89,7 +89,7 @@ export default function Footer() {
           ))}
         </div>
         <p className="text-sm text-slate-400 dark:text-[#52525b]">
-          © {currentYear} Rustom Yadav. Built with Next.js & ❤️
+          © {currentYear} Vijay Yadav. Built with Next.js & ❤️
         </p>
       </div>
     </footer>
