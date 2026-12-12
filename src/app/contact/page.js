@@ -3,7 +3,7 @@ import AnimateOnScroll from '@/components/AnimateOnScroll';
 
 const channels = [
   {
-    href: 'https://www.linkedin.com/in/rustom-yadav/',
+    href: 'https://www.linkedin.com/in/engineer-vijay/',
     label: 'LinkedIn',
     desc: 'Connect with me professionally.',
     color: 'group-hover:text-[#0077b5] dark:group-hover:text-[#0077b5]',
@@ -63,7 +63,7 @@ const channels = [
     ),
   },
   {
-    href: 'https://github.com/rustom-yadav',
+    href: 'https://github.com/vijay-yadav-code',
     label: 'GitHub',
     desc: 'Browse my repositories and projects.',
     color: 'group-hover:text-slate-900 dark:group-hover:text-white',

@@ -1,6 +1,6 @@
 const socialLinks = [
   {
-    href: 'https://www.linkedin.com/in/rustom-yadav/',
+    href: 'https://www.linkedin.com/in/engineer-vijay/',
     label: 'LinkedIn',
     icon: (
       <svg
@@ -34,7 +34,7 @@ const socialLinks = [
     ),
   },
   {
-    href: 'https://github.com/rustom-yadav',
+    href: 'https://github.com/vijay-yadav-code',
     label: 'GitHub',
     icon: (
       <svg

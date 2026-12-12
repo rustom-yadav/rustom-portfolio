@@ -204,7 +204,7 @@ export default function Hero() {
               </svg>
             </Link>
             <a
-              href="https://www.linkedin.com/in/rustom-yadav/"
+              href="https://www.linkedin.com/in/engineer-vijay/"
               target="_blank"
               className="inline-flex items-center gap-2 rounded-xl border-2 border-slate-200 bg-white px-7 py-3.5 text-sm font-semibold text-slate-700 transition-all duration-300 hover:-translate-y-1 hover:border-[#6366f1] hover:text-[#6366f1] hover:shadow-lg dark:border-[#27272a] dark:bg-[#1a1a24] dark:text-[#e4e4e7] dark:hover:border-[#6366f1]/50 dark:hover:text-[#22d3ee]"
             >

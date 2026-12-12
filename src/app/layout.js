@@ -99,8 +99,8 @@ export default function RootLayout({ children }) {
       addressCountry: 'IN',
     },
     sameAs: [
-      'https://github.com/rustom-yadav',
-      'https://linkedin.com/in/rustom-yadav',
+      'https://github.com/vijay-yadav-code',
+      'https://linkedin.com/in/engineer-vijay',
     ],
   };
 

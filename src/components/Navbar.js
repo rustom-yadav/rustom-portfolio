@@ -51,7 +51,7 @@ export default function Navbar() {
     >
       <div className="mx-auto flex max-w-[1200px] items-center justify-between gap-4 px-4 py-3 sm:px-6 sm:py-4">
         <a
-          href="https://github.com/rustom-yadav"
+          href="https://github.com/vijay-yadav-code"
           target="_blank"
           rel="noopener noreferrer"
           className="group inline-flex shrink-0 items-center gap-2 text-base font-bold tracking-tight text-slate-900 transition hover:text-[#6366f1] dark:text-[#e4e4e7] dark:hover:text-[#22d3ee] sm:text-xl"
