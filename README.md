@@ -1,7 +1,7 @@
 # 🚀 MY NEXT.JS PORTFOLIO WEBSITE
 
 > **Live:** [🌐 View Live](https://rustom-portfolio.vercel.app) ·
-> **Repo:** [📂 Source Code](https://github.com/rustom-yadav/rustom-portfolio)
+> **Repo:** [📂 Source Code](https://github.com/vijay-yadav-code/rustom-portfolio)
 
 Portfolio website of **Vijay Yadav (also known as Rustom)** — Software Engineer & System Architecture Enthusiast, Building scalable web ecosystems with Generative & Agentic AI Systems. Built with Next.js, Tailwind CSS, and dark/light theme support.
 
@@ -26,7 +26,7 @@ Portfolio website of **Vijay Yadav (also known as Rustom)** — Software Enginee
 
 ```bash
 # Clone the repository
-git clone https://github.com/rustom-yadav/rustom-portfolio.git
+git clone https://github.com/vijay-yadav-code/rustom-portfolio.git
 
 # Navigate to the project directory
 cd rustom-portfolio
